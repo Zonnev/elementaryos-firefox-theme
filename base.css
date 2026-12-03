@@ -321,6 +321,7 @@ Firefox Nova style changes
     --toolbarbutton-icon-fill: #333333 !important;
     --button-icon-fill: #333333 !important;
     --button-icon-stroke: #333333 !important;
+    --dialog-border-radius: 6px !important;
 
 /* change purple colors of Nova normal mode to greys */
     --color-violet-desaturated-0: rgba(255,255,255,1) !important;
