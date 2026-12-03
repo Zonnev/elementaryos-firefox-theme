@@ -2037,7 +2037,7 @@ tab-group[collapsed] .tab-group-label {
     & .tabbrowser-tab[pinned] {
             min-height: 32px !important;
             max-height: 32px !important;
-            margin: 2px 1px 2px 1px !important;
+            margin: 4px 1px 4px 1px !important;
             padding: 0px 0px 0px 0px !important;
     }
 }
