@@ -1887,7 +1887,7 @@ tab-group[collapsed] .tab-group-label {
     padding: 2px 3px 2px 2px !important;
 }
 #tabbrowser-tabs[orient="vertical"] {
-  & .tabbrowser-tab {
+  & .identity-color-blue, .identity-color-orange, .identity-color-green, .identity-color-pink {
     align-items: stretch !important;
     margin-right: 4px !important;
   }
