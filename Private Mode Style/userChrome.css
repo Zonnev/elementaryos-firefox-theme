@@ -986,6 +986,11 @@ menuitem[checked][type="radio"][disabled]::after {
 
 /*** TOOLBAR ***/
 
+/* do not make buttons go smaller when hovered and clicked on */
+:root {
+    --toolbarbutton-motion-scale: 1 !important;
+}
+
 /* keep default navigation icons small while below icons are bigger */
 #back-button > .toolbarbutton-icon,
 #forward-button .toolbarbutton-icon,
